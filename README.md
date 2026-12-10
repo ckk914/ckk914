@@ -5,11 +5,14 @@
 </div>
 
 <h1 align="center">
-  Hello! I'm Cho Kyoung Kon <br> a Software developer <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="25" height="25" />
+  Hello! I'm Cho Kyoung Kon <br> a Software developer
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="25" height="25" />
 </h1>
 
 <p align="center">
-  <a href="https://github.com/ckk914"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3B5998&center=true&vCenter=true&width=435&lines=Always+learning+new+things;I+can+develop+it+with+a+full+stack" alt="Typing SVG" /></a>
+  <a href="https://github.com/ckk914">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3B5998&center=true&vCenter=true&width=435&lines=Always+learning+new+things;I+can+develop+it+with+a+full+stack" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
@@ -36,76 +39,76 @@
 
 <br/>
 
-
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="25" height="25" /> Tech Stack
 
-<p align="center">
+### Backend & Languages
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/springboot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="NodeJs" />
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="ExpressJs" />
-  <img src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJs" />
-  
-  
-</p>
-<p align="center">
-  
-  
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="NextJs" />
-  <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" alt="SASS" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js" />
+  <img src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/🏃_PowerBuilder-316AC5?style=for-the-badge" alt="PowerBuilder" />
 </p>
 
-<p align="center">
+### Frontend & Web
+
+<p>
+  <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
-<p align="center">
-    <img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/🏃_PowerBuilder-316AC5?style=for-the-badge" alt="PowerBuilder" />
-
+  <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" alt="SASS" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+### Mobile & Desktop
+
+<p>
+  <img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white" alt="Android Studio" />
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+### Database & Backend Services
+
+<p>
+  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
   <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <br>
-  <img src="https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white" alt="Superbase" />
+  <img src="https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Sybase-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="Sybase" />
-
-
-
 </p>
 
-<p align="center">
+### API & Documentation
+
+<p>
   <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger" />
-</p>  
-<p align="center">
+</p>
+
+### Development Tools & Collaboration
+
+<p>
   <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
   <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
   <img src="https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence" />
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="linux" />
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="docker" />
-  <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" alt="kubernetes" />
 
-  
+### Infrastructure & Cloud
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </p>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Bar Chart" width="25" height="25" /> GitHub Stats
@@ -114,35 +117,34 @@
 
   <!-- 깃허브 트로피 -->
 
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=ckk914&theme=dracula&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kyoungkon's GitHub Trophies" />
-</p>
+  <p align="center">
+    <img src="https://trophy.ryglcloud.net/?username=ckk914&theme=dracula&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Kyoungkon's GitHub Trophies" />
+  </p>
 
-<!-- Git Stats-->
-<p align="center">
-  <!-- <a href="https://github.com/ckk914">
-    <img height="165px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ckk914&cache_seconds=7200&layout=compact&theme=dracula&border_radius=10" alt="kyoungkon's GitHub Stats" />
-  </a> -->
-  <br><br>
-  <img height="165px" src="https://streak-stats.demolab.com/?user=lightlymoon&theme=dracula&hide_border=true&cache_seconds=86400" alt="kyoungkon's GitHub Streak" />
-</p>
+  <!-- Git Stats-->
+  <p align="center">
+    <!-- <a href="https://github.com/ckk914">
+      <img height="165px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ckk914&cache_seconds=7200&layout=compact&theme=dracula&border_radius=10" alt="kyoungkon's GitHub Stats" />
+    </a> -->
+    <br><br>
+    <img height="165px" src="https://streak-stats.demolab.com/?user=lightlymoon&theme=dracula&hide_border=true&cache_seconds=86400" alt="kyoungkon's GitHub Streak" />
+  </p>
 
-<div>
-  <!--
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ckk914&show_icons=true&theme=vue&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-    </a>
-  </div>
--->
-  
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=ckk914&show_icons=true&hide=contribs,issues&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)  
-  
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ckk914&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+  <div>
+    <!--
+      <a href="https://github.com/anuraghazra/github-readme-stats">
+        <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ckk914&show_icons=true&theme=vue&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+      </a>
+    </div>
+    -->
 
+  [![GitHub stats](https://github-readme-stats.vercel.app/api?username=ckk914&show_icons=true&hide=contribs,issues&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
 
-<!-- <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=F090C4&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Good+luck!" />
-</div> -->
+  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ckk914&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+
+  <!-- <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=F090C4&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Good+luck!" />
+  </div> -->
   <!--
   <div>
     <a href="https://github.com/anuraghazra/github-readme-stats">
@@ -152,45 +154,45 @@
 </div>
 -->
 
-
   <!--  -->
 
-<!-- git status -->
-<!-- status error : block code -->
-<!-- <div align= center>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ckk914&layout=compact&theme=tokyonight&hide_border=true" />
+  <!-- git status -->
+  <!-- status error : block code -->
+  <!-- <div align= center>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ckk914&layout=compact&theme=tokyonight&hide_border=true" />
+  </div>
+  <div align= center>
+  <img src="https://github-readme-stats.vercel.app/api?username=ckk914&show_icons=true&theme=tokyonight&hide_border=true" />
+  </div> -->
+  <!-- velog lastest page pop -->
+
+  <!-- git animals -->
+  <div align="center">
+    <a href="https://github.com/devxb/gitanimals">
+      <img
+        src="https://render.gitanimals.org/farms/ckk914"
+        width="600"
+        height="300"
+        align="center"
+      />
+    </a>
+  </div>
+
+  <!-- </div>
+  <div align="center">
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ckk914&theme=gruvbox&hide_border=true&date_format=%5BY%20%5DM%20j&mode=weekly" alt="GitHub Streak" /></a>
+  </div> -->
+
+  <!-- <div align="center">
+    <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Money-Mouth%20Face.png" alt="Money-Mouth Face" width="25" height="25" />
+  </div> -->
+
 </div>
-<div align= center>
-<img src="https://github-readme-stats.vercel.app/api?username=ckk914&show_icons=true&theme=tokyonight&hide_border=true" />
-</div> -->
-<!-- velog lastest page pop -->
-
-<!-- git animals -->
-<div align="center">
-  <a href="https://github.com/devxb/gitanimals">
-
-<img
-  src="https://render.gitanimals.org/farms/ckk914"
-  width="600"
-  height="300"
-  align="center"
-/>
-</a>
-
-<!-- </div>
-<div align="center">
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ckk914&theme=gruvbox&hide_border=true&date_format=%5BY%20%5DM%20j&mode=weekly" alt="GitHub Streak" /></a>
-</div> -->
-
-<!-- <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Money-Mouth%20Face.png" alt="Money-Mouth Face" width="25" height="25" />
-</div> -->
-
 
 <!-- footer -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=3b5998&height=100&section=footer" />
 </div>
+
 <br>
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="1" />
-
