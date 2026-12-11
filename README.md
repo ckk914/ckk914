@@ -137,10 +137,9 @@
       </a>
     </div>
     -->
-
-  [![GitHub stats](https://github-readme-stats.vercel.app/api?username=ckk914&show_icons=true&hide=contribs,issues&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
-
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ckk914&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+ <!-- 안나와서 임시 주석 -->
+  <!-- [![GitHub stats](https://github-readme-stats.vercel.app/api?username=ckk914&show_icons=true&hide=contribs,issues&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats) -->
+  <!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ckk914&layout=compact)](https://github.com/anuraghazra/github-readme-stats) -->
 
   <!-- <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=F090C4&center=true&vCenter=true&width=435&lines=Thanks+for+visiting!;Good+luck!" />
