@@ -1,4 +1,3 @@
-
 <br>
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b5998,100:845EF7&height=200&section=header&text=🍀%20Welcome%20to%20Kyoungkon's%20GitHub!%20🕊️&fontSize=40&animation=fadeIn&fontColor=ffffff" />
@@ -39,7 +38,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="36" height="36" /> <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=30&duration=1200&pause=1000&color=4C6EF5&vCenter=true&repeat=false&width=240&height=36&lines=Tech+Stack" alt="Tech Stack" />
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=57A64A&vCenter=true&width=440&height=28&lines=//+Backend+%26+Languages" alt="Backend & Languages" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=8BC34A&vCenter=true&width=440&height=28&lines=//+Backend+%26+Languages" alt="Backend & Languages" />
 
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
@@ -54,7 +53,7 @@
   <img src="https://img.shields.io/badge/🏃_PowerBuilder-316AC5?style=for-the-badge" alt="PowerBuilder" />
 </p>
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=845EF7&vCenter=true&width=440&height=28&lines=//+Frontend+%26+Web" alt="Frontend & Web" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=8BC34A&vCenter=true&width=440&height=28&lines=//+Frontend+%26+Web" alt="Frontend & Web" />
 
 <p>
   <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
@@ -66,13 +65,13 @@
   <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" alt="SASS" />
 </p>
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=845EF7&vCenter=true&width=440&height=28&lines=//+Mobile+%26+Desktop" alt="Mobile & Desktop" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=8BC34A&vCenter=true&width=440&height=28&lines=//+Mobile+%26+Desktop" alt="Mobile & Desktop" />
 
 <p>
   <img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white" alt="Android Studio" />
 </p>
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=845EF7&vCenter=true&width=440&height=28&lines=//+Database+%26+Backend+Services" alt="Database & Backend Services" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=8BC34A&vCenter=true&width=440&height=28&lines=//+Database+%26+Backend+Services" alt="Database & Backend Services" />
 
 <p>
   <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
@@ -84,13 +83,13 @@
   <img src="https://img.shields.io/badge/Sybase-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="Sybase" />
 </p>
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=845EF7&vCenter=true&width=440&height=28&lines=//+API+%26+Documentation" alt="API & Documentation" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=8BC34A&vCenter=true&width=440&height=28&lines=//+API+%26+Documentation" alt="API & Documentation" />
 
 <p>
   <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger" />
 </p>
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=845EF7&vCenter=true&width=440&height=28&lines=//+Development+Tools+%26+Collaboration" alt="Development Tools & Collaboration" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=8BC34A&vCenter=true&width=440&height=28&lines=//+Development+Tools+%26+Collaboration" alt="Development Tools & Collaboration" />
 
 <p>
   <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -100,7 +99,7 @@
   <img src="https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence" />
 </p>
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=845EF7&vCenter=true&width=440&height=28&lines=//+Infrastructure+%26+Cloud" alt="Infrastructure & Cloud" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=8BC34A&vCenter=true&width=440&height=28&lines=//+Infrastructure+%26+Cloud" alt="Infrastructure & Cloud" />
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
