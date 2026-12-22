@@ -39,7 +39,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="36" height="36" /> <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=30&duration=1200&pause=1000&color=4C6EF5&vCenter=true&repeat=false&width=240&height=36&lines=Tech+Stack" alt="Tech Stack" />
 
-### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=845EF7&vCenter=true&width=440&height=28&lines=//+Backend+%26+Languages" alt="Backend & Languages" />
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&repeat=false&color=57A64A&vCenter=true&width=440&height=28&lines=//+Backend+%26+Languages" alt="Backend & Languages" />
 
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
