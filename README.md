@@ -7,7 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=46&duration=2200&pause=1000&color=4C6EF5&center=true&vCenter=true&repeat=false&width=640&height=70&lines=Hello!+I'm+Cho+Kyoung+Kon" alt="Hello! I'm Cho Kyoung Kon" />
   <br/>
   <a href="https://github.com/ckk914">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=845EF7&center=true&vCenter=true&width=480&height=40&lines=Software+Developer;Always+learning+new+things;I+can+develop+it+with+a+full+stack" alt="Software Developer / Always learning new things / I can develop it with a full stack" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=8BC34A&center=true&vCenter=true&width=480&height=40&lines=Software+Developer;Always+learning+new+things;I+can+develop+it+with+a+full+stack" alt="Software Developer / Always learning new things / I can develop it with a full stack" />
   </a>
 </p>
 
@@ -135,7 +135,7 @@
 
 
  <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=28&duration=3000&pause=1000&color=D6336C&center=true&vCenter=true&width=435&height=50&lines=Thanks+for+visiting!;Good+luck!" alt="Thanks for visiting!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=28&duration=3000&pause=1000&color=8BC34A&center=true&vCenter=true&width=435&height=50&lines=Thanks+for+visiting!;Good+luck!+%F0%9F%8D%80" alt="Thanks for visiting! Good luck! 🍀" />
   </div>
   <!--
   <div>
